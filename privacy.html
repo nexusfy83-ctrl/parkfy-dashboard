@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>سياسة الخصوصية — Parkfy</title>
+<meta name="description" content="Parkfy privacy policy · سياسة الخصوصية لتطبيق Parkfy" />
+<style>
+  :root {
+    --bg: #F4F6FA; --surface: #fff; --text: #16202B; --muted: #57687C;
+    --border: #DBE3ED; --accent: #2F5FE0; --accent-soft: #E5EBFC;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0A0E14; --surface: #121923; --text: #E8EDF4; --muted: #8C9BB0;
+      --border: #26313F; --accent: #6089FF; --accent-soft: #1C2A4A;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.85 "Segoe UI", Tahoma, "Noto Sans Arabic", system-ui, sans-serif;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; }
+  .mark {
+    width: 40px; height: 40px; border-radius: 11px; color: #fff; font-weight: 800;
+    display: grid; place-items: center; font-size: 22px;
+    background: linear-gradient(135deg, #1E4FD8, #6C3BF6);
+  }
+  .switch { display: inline-flex; border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
+  .switch button {
+    border: 0; background: transparent; color: var(--text); padding: 7px 16px;
+    font: inherit; font-size: 14px; cursor: pointer;
+  }
+  .switch button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+  article {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 16px; padding: 28px 24px;
+  }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  h2 { font-size: 18px; margin: 30px 0 6px; color: var(--accent); }
+  p, li { margin: 6px 0; }
+  ul { padding-inline-start: 22px; }
+  .updated { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
+  .note {
+    background: var(--accent-soft); border-radius: 12px; padding: 12px 16px; margin: 14px 0;
+  }
+  a { color: var(--accent); }
+  code { background: var(--accent-soft); padding: 1px 6px; border-radius: 6px; font-size: 14px; }
+  .lang { display: none; }
+  .lang.on { display: block; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 20px; }
+</style>
+<noscript><style>.lang { display: block !important; margin-bottom: 28px; }</style></noscript>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="mark">P</span> Parkfy</div>
+    <div class="switch" role="group" aria-label="Language / اللغة">
+      <button type="button" id="btn-ar" aria-pressed="true">العربية</button>
+      <button type="button" id="btn-en" aria-pressed="false">English</button>
+    </div>
+  </header>
+
+  <!-- ===================== العربية ===================== -->
+  <article class="lang on" id="ar" lang="ar" dir="rtl">
+    <h1>سياسة الخصوصية</h1>
+    <div class="updated">آخر تحديث: 10 ديسمبر 2026</div>
+
+    <p>Parkfy («نحن») تطبيق لإدارة مواقف السيارات: تسجيل دخول وخروج السيارات، طباعة الوصولات، الاشتراكات الشهرية، ولوحة متابعة لصاحب الموقف. يستخدمه أصحاب المواقف وعمالهم. <strong>الحسابات تُنشأ من قبل مدير النظام فقط، ولا يوجد تسجيل ذاتي داخل التطبيق.</strong></p>
+    <p>للتواصل بخصوص الخصوصية أو بياناتك: <a href="mailto:nexusfy83@gmail.com">nexusfy83@gmail.com</a></p>
+
+    <h2>1. البيانات التي نجمعها</h2>
+    <ul>
+      <li><strong>حساب الدخول:</strong> البريد الإلكتروني وكلمة المرور. كلمة المرور تُخزَّن مُجزَّأة (hash) لدى خدمة المصادقة ولا نستطيع الاطلاع عليها.</li>
+      <li><strong>بيانات الموقف:</strong> اسم الموقف، اسم المالك، رقم الهاتف، المحافظة، السعة، التسعيرة والعملة، وحالة الاشتراك.</li>
+      <li><strong>سجلات الدخول والخروج:</strong> رقم لوحة السيارة، وقت الدخول والخروج، المبلغ المحصَّل، ومعرّف الجلسة.</li>
+      <li><strong>المشتركون الشهريون:</strong> رقم اللوحة، واسم صاحب السيارة ورقم هاتفه (اختياريان)، وتواريخ الاشتراك ومبلغه. يُدخلها صاحب الموقف أو العامل.</li>
+      <li><strong>معرّف الجهاز:</strong> رقم عشوائي يُنشأ عند تثبيت التطبيق ويُستخدم فقط لربط الحساب بعدد محدود من الأجهزة. لا نقرأ أي معرّف عتادي للجهاز ولا معرّف الإعلانات.</li>
+      <li><strong>صور اللوحات:</strong> يلتقطها التطبيق بكاميرا الجهاز لقراءة رقم اللوحة. <strong>تُحفظ على جهازك فقط وتُحذف تلقائياً بعد 24 ساعة من وقت الدخول، ولا تُرفع إلى خوادمنا.</strong> الاستثناء الوحيد: إذا تعذّرت قراءة لوحة عربية الأحرف على الجهاز، تُرسَل الصورة المقتطعة مؤقتاً عبر خادمنا إلى خدمة Google Cloud Vision لاستخراج النص فقط، ولا نحتفظ بها.</li>
+      <li><strong>بيانات محلية على الجهاز:</strong> عنوان طابعة البلوتوث المختارة، إعدادات الطباعة، ونسخة من قائمة المشتركين لتعمل الميزة بدون إنترنت.</li>
+      <li><strong>مدفوعات الاشتراك (لوحة الويب فقط):</strong> رقم الطلب والمبلغ والحالة ومعرّف العملية من ZainCash. لا نرى ولا نخزّن بيانات محفظتك.</li>
+    </ul>
+    <div class="note"><strong>ما لا نجمعه:</strong> الموقع الجغرافي، الميكروفون، جهات الاتصال، الرسائل، أو ملفاتك. لا نعرض إعلانات، ولا نستخدم أدوات تتبّع أو تحليلات، ولا نبيع بياناتك. (حالياً لا نستخدم أي أداة لتقارير الأعطال؛ وإذا أضفناها سنحدّث هذه الصفحة.)</div>
+
+    <h2>2. كيف نستخدم البيانات</h2>
+    <ul>
+      <li>تشغيل الخدمة: تسجيل الدخول والخروج، قراءة اللوحات، الطباعة، والاشتراكات الشهرية.</li>
+      <li>مزامنة السيارات بين أجهزة الموقف نفسه، وعرضها في لوحة المتابعة لصاحب الموقف.</li>
+      <li>حماية الحساب ومنع استخدامه على أجهزة غير مصرّح بها.</li>
+      <li>إدارة الاشتراك والدعم الفني.</li>
+    </ul>
+
+    <h2>3. أذونات الجهاز</h2>
+    <ul>
+      <li><strong>الكاميرا:</strong> لتصوير اللوحات ومسح رمز QR على الوصل.</li>
+      <li><strong>البلوتوث:</strong> للاتصال بطابعة الوصولات.</li>
+      <li><strong>الإنترنت:</strong> للمزامنة مع الخادم.</li>
+    </ul>
+
+    <h2>4. من يعالج بياناتك</h2>
+    <p>نستعين بمزوّدي خدمات يعالجون البيانات نيابةً عنا ولأغراض التشغيل فقط:</p>
+    <ul>
+      <li><strong>Supabase:</strong> استضافة قاعدة البيانات وتسجيل الدخول والمزامنة.</li>
+      <li><strong>Google Cloud Vision:</strong> قراءة اللوحات العربية الأحرف عند الحاجة فقط (انظر أعلاه).</li>
+      <li><strong>ZainCash:</strong> دفع اشتراك الموقف عبر لوحة الويب، وليس داخل التطبيق.</li>
+      <li><strong>GitHub Pages:</strong> استضافة صفحات لوحة الويب.</li>
+    </ul>
+    <p>لا نشارك بياناتك مع أي جهة أخرى إلا إذا أُلزمنا بذلك قانوناً. بالنسبة لبيانات سيارات وزبائن الموقف (أرقام اللوحات وأسماء المشتركين وهواتفهم)، صاحب الموقف هو المسؤول عنها وعن إبلاغ زبائنه، ونحن نعالجها نيابةً عنه.</p>
+
+    <h2>5. الأمان</h2>
+    <ul>
+      <li>تُنقل البيانات مشفّرة (HTTPS/TLS).</li>
+      <li>تُعزل بيانات كل موقف عن غيره بقواعد وصول على مستوى الصفوف، فلا يرى موقف بيانات موقف آخر.</li>
+      <li>كلمات المرور مُجزَّأة ولا تُخزَّن كنص.</li>
+    </ul>
+
+    <h2>6. الاحتفاظ بالبيانات</h2>
+    <p>تبقى سجلات الجلسات والمشتركين ما دام الحساب فعّالاً لأغراض التقارير. صور اللوحات تُحذف بعد 24 ساعة. عند حذف الحساب تُحذف بياناته كما هو موضح أدناه.</p>
+
+    <h2 id="delete-ar">7. حذف الحساب والبيانات وحقوقك</h2>
+    <p>يمكنك في أي وقت طلب الاطلاع على بياناتك أو تصحيحها أو حذف حسابك وجميع بياناته (سجلات السيارات، المشتركين، الأجهزة المرتبطة، وبيانات الموقف). أرسل طلبك إلى <a href="mailto:nexusfy83@gmail.com?subject=Delete%20my%20Parkfy%20account">nexusfy83@gmail.com</a> من البريد المسجّل بالحساب، ونحذف البيانات خلال 30 يوماً من تأكيد الطلب. حذف التطبيق من جهازك يمسح الصور والبيانات المحلية فقط.</p>
+
+    <h2>8. الأطفال</h2>
+    <p>التطبيق مخصّص لأصحاب الأعمال وعمالهم وغير موجّه للأطفال.</p>
+
+    <h2>9. التغييرات</h2>
+    <p>قد نحدّث هذه السياسة، وسننشر النسخة الجديدة هنا مع تاريخ آخر تحديث.</p>
+  </article>
+
+  <!-- ===================== English ===================== -->
+  <article class="lang" id="en" lang="en" dir="ltr">
+    <h1>Privacy Policy</h1>
+    <div class="updated">Last updated: December 10, 2026</div>
+
+    <p>Parkfy ("we") is a parking-lot management app: vehicle check-in and check-out, receipt printing, monthly subscriptions, and an owner dashboard. It is used by lot owners and their staff. <strong>Accounts are created only by the system administrator; there is no self-registration in the app.</strong></p>
+    <p>Privacy questions or requests: <a href="mailto:nexusfy83@gmail.com">nexusfy83@gmail.com</a></p>
+
+    <h2>1. Data we collect</h2>
+    <ul>
+      <li><strong>Sign-in account:</strong> email address and password. The password is stored hashed by the authentication service; we cannot read it.</li>
+      <li><strong>Lot details:</strong> lot name, owner name, phone number, governorate, capacity, tariff and currency, and subscription status.</li>
+      <li><strong>Entry and exit records:</strong> vehicle plate number, entry and exit time, amount charged, and a session identifier.</li>
+      <li><strong>Monthly subscribers:</strong> plate number, the car owner's name and phone number (both optional), and the subscription dates and amount. Entered by the lot owner or staff.</li>
+      <li><strong>Device identifier:</strong> a random number generated when the app is installed, used only to limit an account to a small number of devices. We do not read any hardware identifier or the advertising ID.</li>
+      <li><strong>Plate photos:</strong> taken with the device camera to read the plate number. <strong>They are stored on your device only and automatically deleted 24 hours after entry; they are not uploaded to our servers.</strong> One exception: if on-device reading fails for an Arabic-script plate, the cropped image is sent temporarily through our server to Google Cloud Vision solely to extract the text, and we do not keep it.</li>
+      <li><strong>Local data on the device:</strong> the chosen Bluetooth printer address, print settings, and a copy of the subscriber list so the feature works offline.</li>
+      <li><strong>Subscription payments (web dashboard only):</strong> order number, amount, status and the transaction ID from ZainCash. We do not see or store your wallet details.</li>
+    </ul>
+    <div class="note"><strong>What we do not collect:</strong> precise or approximate location, microphone, contacts, messages, or your files. We show no ads, use no tracking or analytics tools, and do not sell your data. (We currently use no crash-reporting tool; if we add one, this page will be updated.)</div>
+
+    <h2>2. How we use data</h2>
+    <ul>
+      <li>To run the service: check-in/out, plate reading, printing and monthly subscriptions.</li>
+      <li>To sync vehicles across the same lot's devices and show them on the owner dashboard.</li>
+      <li>To protect accounts and prevent use on unauthorised devices.</li>
+      <li>To manage subscriptions and provide support.</li>
+    </ul>
+
+    <h2>3. Device permissions</h2>
+    <ul>
+      <li><strong>Camera:</strong> to photograph plates and scan the QR code on a ticket.</li>
+      <li><strong>Bluetooth:</strong> to connect to a receipt printer.</li>
+      <li><strong>Internet:</strong> to sync with the server.</li>
+    </ul>
+
+    <h2>4. Who processes your data</h2>
+    <p>We use service providers that process data on our behalf, for operating the service only:</p>
+    <ul>
+      <li><strong>Supabase:</strong> database hosting, sign-in and sync.</li>
+      <li><strong>Google Cloud Vision:</strong> reading Arabic-script plates, only when needed (see above).</li>
+      <li><strong>ZainCash:</strong> payment of the lot's subscription through the web dashboard, not inside the app.</li>
+      <li><strong>GitHub Pages:</strong> hosting of the web dashboard pages.</li>
+    </ul>
+    <p>We do not share your data with anyone else unless legally required. For a lot's vehicle and customer data (plate numbers, subscriber names and phones), the lot owner is responsible for it and for informing their customers; we process it on the owner's behalf.</p>
+
+    <h2>5. Security</h2>
+    <ul>
+      <li>Data is encrypted in transit (HTTPS/TLS).</li>
+      <li>Each lot's data is isolated from other lots by row-level access rules.</li>
+      <li>Passwords are hashed and never stored as plain text.</li>
+    </ul>
+
+    <h2>6. Retention</h2>
+    <p>Session and subscriber records are kept while the account is active, for reporting. Plate photos are deleted after 24 hours. When an account is deleted, its data is removed as described below.</p>
+
+    <h2 id="delete">7. Deleting your account and data, and your rights</h2>
+    <p>You may at any time ask to access, correct, or delete your data, or delete your account together with all its data (vehicle records, subscribers, linked devices and lot details). Email <a href="mailto:nexusfy83@gmail.com?subject=Delete%20my%20Parkfy%20account">nexusfy83@gmail.com</a> from the address registered on the account, and we will delete the data within 30 days of confirming the request. Uninstalling the app removes only the photos and local data on your device.</p>
+
+    <h2>8. Children</h2>
+    <p>The app is intended for business owners and their staff and is not directed at children.</p>
+
+    <h2>9. Changes</h2>
+    <p>We may update this policy; the new version will be posted here with its date.</p>
+  </article>
+
+  <footer>© Parkfy · <a href="mailto:nexusfy83@gmail.com">nexusfy83@gmail.com</a></footer>
+</div>
+
+<script>
+  (function () {
+    var ar = document.getElementById("ar"), en = document.getElementById("en");
+    var bAr = document.getElementById("btn-ar"), bEn = document.getElementById("btn-en");
+    function show(lang) {
+      var isAr = lang !== "en";
+      ar.classList.toggle("on", isAr);
+      en.classList.toggle("on", !isAr);
+      bAr.setAttribute("aria-pressed", isAr);
+      bEn.setAttribute("aria-pressed", !isAr);
+      document.documentElement.lang = isAr ? "ar" : "en";
+      document.documentElement.dir = isAr ? "rtl" : "ltr";
+    }
+    bAr.onclick = function () { show("ar"); };
+    bEn.onclick = function () { show("en"); };
+    // ?lang=en or the #delete anchor (used as the deletion-request URL) open English.
+    var q = new URLSearchParams(location.search).get("lang");
+    show(q === "en" || location.hash === "#delete" ? "en" : "ar");
+    if (location.hash) {
+      var el = document.querySelector(location.hash);
+      if (el) setTimeout(function () { el.scrollIntoView(); }, 50);
+    }
+  })();
+</script>
+</body>
+</html>
